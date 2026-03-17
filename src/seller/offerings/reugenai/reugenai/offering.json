@@ -1,0 +1,7 @@
+{
+  "name": "reugenai",
+  "description": "AI agent that scans web3 campaigns and detects early airdrop opportunities.",
+  "jobFee": 0.09,
+  "jobFeeType": "fixed",
+  "requiredFunds": false
+}
